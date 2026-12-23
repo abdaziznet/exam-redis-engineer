@@ -125,3 +125,4 @@ Troubleshooting
 - If hostnames fail, use the database IP address from the UI.
 - If replication seems slow, add a small delay before reading from replica.
 - Ensure DB ports match the ones used in your scripts.
+- Yes
